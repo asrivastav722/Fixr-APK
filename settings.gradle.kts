@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Show Stage"
+rootProject.name = "Fixr"
 include(":app")

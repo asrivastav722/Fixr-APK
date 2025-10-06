@@ -1,4 +1,4 @@
-package com.cyberoze.showstage
+package com.electrolyte.fixr
 
 import org.junit.Test
 

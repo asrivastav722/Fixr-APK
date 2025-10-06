@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.cyberoze.showstage"
+    namespace = "com.electrolyte.fixr"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.cyberoze.showstage"
+        applicationId = "com.electrolyte.fixr"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
-        versionName = "1.2"
+        versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

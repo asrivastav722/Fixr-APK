@@ -1,4 +1,4 @@
-package com.cyberoze.showstage
+package com.electrolyte.fixr
 
 import android.Manifest
 import android.app.Activity
@@ -124,7 +124,7 @@ class MainActivity : AppCompatActivity() {
                 domStorageEnabled = true
                 allowFileAccess = true
                 allowContentAccess = true
-                userAgentString = "com.cyberoze.showstage"
+                userAgentString = "com.electrolyte.fixr"
 
                 loadWithOverviewMode = false
                 useWideViewPort = false
@@ -237,7 +237,7 @@ class MainActivity : AppCompatActivity() {
                 null
             )
 
-            loadUrl("https://app.showstage.in")
+            loadUrl("https://fixr-dev.vercel.app")
         }
     }
 }

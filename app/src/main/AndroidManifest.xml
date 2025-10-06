@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.cyberoze.showstage">
+    package="com.electrolyte.fixr">
 
     <!-- Permissions -->
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -16,10 +16,10 @@
 
     <application
         android:allowBackup="true"
-        android:label="Show Stage"
+        android:label="Fixr"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:theme="@style/Theme.ShowStage">
+        android:theme="@style/Theme.Fixr">
 
         <activity
             android:name=".MainActivity"
@@ -39,7 +39,7 @@
                 <category android:name="android.intent.category.BROWSABLE"/>
                 <data
                     android:scheme="https"
-                    android:host="app.showstage.in"
+                    android:host="fixr-dev.vercel.app"
                     android:pathPrefix="/"/>
             </intent-filter>
         </activity>
